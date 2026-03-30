@@ -1,0 +1,8 @@
+{
+  "name": "La vache Laamirat - Car Wash Booking",
+  "description": "A professional PWA for car wash booking with offline support and admin dashboard.",
+  "requestFramePermissions": [
+    "geolocation",
+    "notifications"
+  ]
+}
